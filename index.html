@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Doce Amoreco</title>
+  <meta name="theme-color" content="#FAF9F6">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Amoreco">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+  <header class="top">
+    <span class="brand">Doce Amoreco</span>
+    <span id="sync" class="sync"></span>
+  </header>
+  <div id="offline" class="offline" hidden>Sem internet. Mostrando os últimos dados salvos neste celular. Não dá pra salvar agora.</div>
+  <main id="main"></main>
+  <nav class="tabs" id="tabs">
+    <button data-tab="inicio">Início</button>
+    <button data-tab="pedido">+ Pedido</button>
+    <button data-tab="gasto">− Gasto</button>
+    <button data-tab="produtos">Produtos</button>
+  </nav>
+  <div id="toast" class="toast" hidden></div>
+  <div id="pin" class="pin" hidden>
+    <form id="pinForm" class="pin-box">
+      <img src="icons/icon-192.png" alt="" width="72" height="72">
+      <h1>Doce Amoreco</h1>
+      <p>Digite o PIN de 4 números</p>
+      <input id="pinInput" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" aria-label="PIN">
+      <p id="pinMsg" class="pin-msg"></p>
+      <button class="btn primary" type="submit">Entrar</button>
+    </form>
+  </div>
+  <script src="config.js?v=1"></script>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
