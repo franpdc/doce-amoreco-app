@@ -3,7 +3,7 @@
 App (PWA) da confeitaria: pedidos, gastos e custos.
 
 - App: https://franpdc.github.io/doce-amoreco-app/
-- Planilha com os dados: "Doce Amoreco - dados" no Google Drive (o link aparece no registro do `setup()`)
+- Planilha com os dados: https://docs.google.com/spreadsheets/d/1Yd_01eHleAro5gRqVRviXVrb7x8CltjftynCXNO2M40/edit
 - Script: https://script.google.com/d/1t7arjiklVIPjMMOO0npwV0KWeDCxYyDXM9442tu5LNhhciZz77WgPYPo/edit
 - Deployment da API: `AKfycbwjWgUXFPXH-z8OBkZ8h9jsNW7a4MMRqOVWjtgTJ-9qj_escruAc0ZT-bBzH4NaHRhq_Q`
 
